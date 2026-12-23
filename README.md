@@ -1,4 +1,4 @@
-```md
+
 <!-- ===================== HEADER ===================== -->
 
 <div align="center">
@@ -7,19 +7,19 @@
 
 <br/>
 
-### Hi there, I'm Aditi 👋
+### Hi there, I'm Aditi! 👋
 
-**B.Tech IT @ VJTI Mumbai**
+**B.Tech IT Student @ VJTI Mumbai**
 
 Building intelligent systems, exploring new technologies and turning ideas into reality.
 
 <br/>
 
 <a href="https://github.com/Adititodekar">
-<img src="https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github&logoColor=white"/>
 </a>
 <a href="https://www.linkedin.com/in/aditi-todekar-1458a1345/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-18181B?style=flat-square&logo=linkedin&logoColor=B9A6F6"/>
+  <img src="https://img.shields.io/badge/LinkedIn-18181B?style=flat-square&logo=linkedin&logoColor=B9A6F6"/>
 </a>
 
 <br/><br/>
@@ -28,7 +28,7 @@ Building intelligent systems, exploring new technologies and turning ideas into 
 
 ---
 
-<!-- ===================== ABOUT ===================== -->
+<!-- ===================== ABOUT ME ===================== -->
 
 ## About Me
 
@@ -49,13 +49,13 @@ I'm an Information Technology undergraduate at **Veermata Jijabai Technological 
 **Languages**
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,cpp,c,js,html,css" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,js,html,css"/>
 </p>
 
 **AI / ML & Data Science**
 
 <p>
-<img src="https://skillicons.dev/icons?i=tensorflow,opencv,sklearn" />
+  <img src="https://skillicons.dev/icons?i=tensorflow,opencv,sklearn"/>
 </p>
 
 `NumPy` · `Pandas` · `Matplotlib` · `Sentence Transformers` · `ChromaDB` · `FAISS` · `BM25` · `LangChain` · `LangGraph` · `Tesseract OCR`
@@ -63,7 +63,7 @@ I'm an Information Technology undergraduate at **Veermata Jijabai Technological 
 **Development & Tools**
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,flask,react,sqlite,linux" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,flask,react,sqlite,linux"/>
 </p>
 
 `Streamlit` · `REST APIs` · `Plotly` · `Git` · `VS Code`
@@ -76,7 +76,7 @@ I'm an Information Technology undergraduate at **Veermata Jijabai Technological 
 
 <div align="center">
 
-*Some ideas I've been building, experimenting with and learning from.*
+*Building, experimenting and learning through real-world projects.*
 
 </div>
 
@@ -194,7 +194,7 @@ I believe contributing to open source is one of the best ways to learn, collabor
 ## Currently Exploring
 
 | Area | Focus |
-|---|---|
+|:---|:---|
 | AI / ML | Intelligent systems and model development |
 | LLMs | Transformer architectures and inference |
 | RAG | Advanced retrieval and evidence-grounded generation |
@@ -211,12 +211,14 @@ I believe contributing to open source is one of the best ways to learn, collabor
 
 I'm always open to interesting ideas, collaborations and opportunities to learn.
 
-<a href="https://github.com/Adititodekar">
-<img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white"/>
+<br/>
+
+<a href="https://github.com/Adititodekar" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=B9A6F6"/>
+<a href="https://www.linkedin.com/in/aditi-todekar-1458a1345/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=B9A6F6"/>
 </a>
 
 <br/><br/>
@@ -226,4 +228,3 @@ I'm always open to interesting ideas, collaborations and opportunities to learn.
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:101014,50:292638,100:8B78C6&height=100&section=footer"/>
 
 </div>
-```
